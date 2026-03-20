@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+	<head>
+		<meta charset="UTF-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" >
+		<link rel="stylesheet" href="style.css">	
+		<title>
+		Suzana Vieira Agenda
+		</title>
+	</head>
+	<body>
+		<header>
+			<nav>
+				<a href="inicio.html"><img src="inicio.png" alt="Imagem representando comunicação e fala" width="60"></a>
+				<a href="biografia.html">Biografia</a>
+				<a href="curriculo.html">Currículo</a>
+				<a href="agenda.html">Agenda</a>
+				<a href="ajuda.html">Ajuda</a>
+			</nav>	
+		</header>
+		<main>
+			<section>
+				<h1>Agenda</h1>
+				<div class="semanas">
+					<img class="semanaAnterior" onclick="semanaAnterior()" src="backward.png" alt="Imagem de uma seta para retroceder a agenda" width="70">
+					<img class="proximaSemana" onclick="proximaSemana()" src="forward.png" alt="Imagem de uma seta para progredir a agenda" width="70">
+				</div>
+				<table>
+					<tr>
+						<th>Horário</th> 
+						<th id="seg">Segunda</th>
+						<th id="ter">Terça</th>
+						<th id="qua">Quarta</th>
+						<th id="qui">Quinta</th>
+						<th id="sex">Sexta</th>
+					</tr>
+					<tr>
+						<th>8:00</th>
+						<td id="seg8" onclick="agendar(this)">Livre</td>
+						<td id="ter8" onclick="agendar(this)">Lauro Pereira</td>
+						<td id="qua8" onclick="agendar(this)" >Heloísa Bock</td>
+						<td id="qui8" onclick="agendar(this)">Livre</td>
+						<td id="sex8" onclick="agendar(this)" >Jairo Alckmin</td>
+					</tr>
+					<tr>
+						<th>9:00</th>
+						<td id="seg9" onclick="agendar(this)">Cássio Poppe</td>
+						<td id="ter9" onclick="agendar(this)">Jamal Cavalier</td>
+						<td id="qua9" onclick="agendar(this)">Livre</td>
+						<td id="qui9" onclick="agendar(this)">Silas Ludovique</td>
+						<td id="sex9" onclick="agendar(this)">Livre</td>
+					</tr>	
+					<tr>
+						<th>10:00</th>
+						<td id="seg10" onclick="agendar(this)">Livre</td>
+						<td id="ter10" onclick="agendar(this)">Jó Figueiredo</td>
+						<td id="qua10" onclick="agendar(this)">Livre</td>
+						<td id="qui10" onclick="agendar(this)">Fábio Toledo</td>
+						<td id="sex10" onclick="agendar(this)">Paulo Abdub</td>
+					</tr>					
+					<tr>
+						<th>11:00</th>
+						<td id="seg11" onclick="agendar(this)">Claúdia Braga</td>
+						<td id="ter11" onclick="agendar(this)">Paloma Panzzini</td>
+						<td id="qua11" onclick="agendar(this)">Livre</td>
+						<td id="qui11" onclick="agendar(this)">Livre</td>
+						<td id="sex11" onclick="agendar(this)">Laura Fulz</td>
+					</tr>	
+					<tr>
+						<th>12:00</th>
+						<td id="seg12" onclick="agendar(this)">Livre</td>
+						<td id="ter12" onclick="agendar(this)">Livre</td>
+						<td id="qua12" onclick="agendar(this)">Fernando Mesquita</td>
+						<td id="qui12" onclick="agendar(this)">Douglas Rosick</td>
+						<td id="sex12" onclick="agendar(this)">Liandra Foreman</td>
+					</tr>
+					<tr>
+						<th></th> 
+						<th></th>
+						<th></th>
+						<th></th>
+						<th></th>
+						<th></th>
+					</tr>
+					<tr>
+						<th>13:00</th>
+						<td id="seg13" onclick="agendar(this)">Livre</td>
+						<td id="ter13" onclick="agendar(this)">Livre</td>
+						<td id="qua13" onclick="agendar(this)">Livre</td>
+						<td id="qui13" onclick="agendar(this)">Livre</td>
+						<td id="sex13" onclick="agendar(this)">Livre</td>
+					</tr>
+					<tr>
+						<th>14:00</th>
+						<td id="seg14" onclick="agendar(this)">Livre</td>
+						<td id="ter14" onclick="agendar(this)">Amanda Ortega</td>
+						<td id="qua14" onclick="agendar(this)">Thais Holz</td>
+						<td id="qui14" onclick="agendar(this)">Jesus Siqueira</td>
+						<td id="sex14" onclick="agendar(this)">Livre</td>
+					</tr>					
+					<tr>
+						<th>15:00</th>
+						<td id="seg15" onclick="agendar(this)">Livre</td>
+						<td id="ter15" onclick="agendar(this)">Livre</td>
+						<td id="qua15" onclick="agendar(this)">Livre</td>
+						<td id="qui15" onclick="agendar(this)">Juliana Santos</td>
+						<td id="sex15" onclick="agendar(this)">Silvia Carpini</td>
+					</tr>					
+					<tr>
+						<th>16:00</th>
+						<td id="seg16" onclick="agendar(this)">Henrique Laux</td>
+						<td id="ter16" onclick="agendar(this)">Carla Peres</td>
+						<td id="qua16" onclick="agendar(this)">Livre</td>
+						<td id="qui16" onclick="agendar(this)">Cintia Renault</td>
+						<td id="sex16" onclick="agendar(this)">Livre</td>
+					</tr>					
+					<tr>
+						<th>17:00</th>
+						<td id="seg17" onclick="agendar(this)">Luis Altman</td>
+						<td id="ter17" onclick="agendar(this)">Livre</td>
+						<td id="qua17" onclick="agendar(this)">Caio Muller</td>
+						<td id="qui17" onclick="agendar(this)">Livre</td>
+						<td id="sex17" onclick="agendar(this)">Estefane Tavarez</td>
+					</tr>					
+					<tr>
+						<th>18:00</th>
+						<td id="seg18" onclick="agendar(this)">Ana Clara Barboza</td>
+						<td id="ter18" onclick="agendar(this)">Livre</td>
+						<td id="qua18" onclick="agendar(this)">Livre</td>
+						<td id="qui18" onclick="agendar(this)">Carlos Rizzi</td>
+						<td id="sex18" onclick="agendar(this)">Antonio Mahl</td>
+					</tr>	
+					<tr>
+						<th></th> 
+						<th></th>
+						<th></th>
+						<th></th>
+						<th></th>
+						<th></th>
+					</tr>
+					<tr>
+						<th>19:00</th>
+						<td id="seg19" onclick="agendar(this)">Livre</td>
+						<td id="ter19" onclick="agendar(this)">Camila Casagrande</td>
+						<td id="qua19" onclick="agendar(this)">Juan Silva</td>
+						<td id="qui19" onclick="agendar(this)">Livre</td>
+						<td id="sex19" onclick="agendar(this)">Sheila Morais</td>
+					</tr>					
+					<tr>
+						<th>20:00</th>
+						<td id="seg20" onclick="agendar(this)">Bruna Cabrini</td>
+						<td id="ter20" onclick="agendar(this)">Livre</td>
+						<td id="qua20" onclick="agendar(this)">Yuri Dias</td>
+						<td id="qui20" onclick="agendar(this)">Livre</td>
+						<td id="sex20" onclick="agendar(this)">Livre</td>
+					</tr>	
+					<tr>
+						<th>21:00</th>
+						<td id="seg21" onclick="agendar(this)">Livre</td>
+						<td id="ter21" onclick="agendar(this)">Ester Ferreira</td>
+						<td id="qua21" onclick="agendar(this)">Julia Oliveira</td>
+						<td id="qui21" onclick="agendar(this)">Antonio Ortiz</td>
+						<td id="sex21" onclick="agendar(this)">Livre</td>
+					</tr>	
+				</table>
+			</section>
+		</main>
+		<footer>
+			<section>
+				<h2 class="contato">Contato</h2>
+				<a href="https://www.instagram.com" target="_blank" rel="noopener noreferrer"><img src="instagram.png" alt="Imagem representando uma rede social" width="30"></a>
+				<a href="https://www.tiktok.com" target="_blank" rel="noopener noreferrer"><img src="tiktok.png" alt="Imagem representando uma rede social" width="30"></a>
+				<a href="https://www.whatsapp.com" target="_blank" rel="noopener noreferrer"><img src="whats.png" alt="Imagem representando uma rede social"  width="30"></a>
+				<h3 class="copyrights">Copyrights GBR</h3>
+			</section>
+		</footer>
+		<script src="agenda.js"></script>
+	</body>
+
+</html>
